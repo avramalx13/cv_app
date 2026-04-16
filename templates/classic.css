@@ -1,0 +1,91 @@
+@page {
+    size: A4;
+    margin: 1.5cm;
+}
+
+body {
+    font-family: Helvetica, Arial, sans-serif;
+    color: #333333;
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.resume-container {
+    padding: 10px;
+}
+
+.resume-header {
+    text-align: center;
+    border-bottom: 2px solid #2c3e50;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
+
+.resume-header h1 {
+    font-size: 26px;
+    color: #2c3e50;
+    margin-bottom: 6px;
+}
+
+.contact-info {
+    font-size: 11px;
+    color: #555555;
+}
+
+.section {
+    margin-bottom: 16px;
+}
+
+.section h2 {
+    font-size: 14px;
+    color: #2c3e50;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #bdc3c7;
+    padding-bottom: 4px;
+    margin-bottom: 8px;
+}
+
+.summary {
+    font-size: 11px;
+    line-height: 1.6;
+    color: #444444;
+}
+
+.skills-text {
+    font-size: 11px;
+    color: #444444;
+    line-height: 1.6;
+}
+
+.entry {
+    margin-bottom: 10px;
+}
+
+.entry-header td {
+    font-size: 12px;
+    padding: 0;
+}
+
+.entry-sub {
+    font-size: 11px;
+    color: #666666;
+    margin-bottom: 3px;
+}
+
+.entry-desc {
+    font-size: 10px;
+    line-height: 1.5;
+    color: #555555;
+}
+
+.date {
+    font-size: 10px;
+    color: #888888;
+}
+
+.letter-body p {
+    font-size: 11px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
